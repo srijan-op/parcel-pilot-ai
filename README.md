@@ -2,7 +2,7 @@
 
 **Demo:** [http://13.233.45.207:3000](http://13.233.45.207:3000)
 
-AI support agent for **ParcelPilot** (B2B logistics), built for the CalQuity AI Agent Assessment.
+AI support agent for **ParcelPilot** (B2B logistics).
 
 Customer and internal users can ask natural-language questions about orders, cancellations, service credits, SLAs, and policies. The system answers only from the supplied data pack, enforces account access in the **tool layer**, shows which tools ran, and requires **human confirmation** before write actions (escalation, ticket update, follow-up).
 
