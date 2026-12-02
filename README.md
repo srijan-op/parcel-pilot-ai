@@ -1,6 +1,5 @@
 # ParcelPilot Assist
 
-**Demo:** [http://13.233.45.207:3000](http://13.233.45.207:3000)
 
 AI support agent for **ParcelPilot** (B2B logistics).
 
